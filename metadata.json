@@ -1,0 +1,6 @@
+{
+  "name": "Slaughterbot 3.1 Exhibition",
+  "description": "Interactive 3D digital-twin exhibition, multimodal AI simulation, robotic cell visualization, and multi-agent business planning presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
